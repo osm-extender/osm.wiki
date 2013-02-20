@@ -15,7 +15,25 @@ A key will generally look like this: <prepend>-<osm|ogm>-<key>
 
 Examples:
 
-  * Section(s)
-    * 'sections-<osm\_user\_id>' - An Array of Osm::Section which the user can access
-    * 'section-<section\_id>' - An individual section
-    * 'permissions-<osm\_user\_id>' - A Hash of permissions the user has on each section (keys are section IDs)
+  * 'sections-<osm\_user\_id>' - An Array of the IDs of Section's which the user can access
+  * 'section-<section\_id>' - An individual section
+  * 'permissions-<osm\_user\_id>' - A Hash of permissions the user has on each section (keys are section IDs)
+  * 'terms-<osm\_user\_id>' - An Array of the IDs for Terms the user can access
+  * 'term-<term\_id>' - An individual term
+  * 'members-<section\_id>-<term\_id>' - Members of a section in a term
+  * 'api\_access-<user\_id>-<section\_id>' - An Array of API IDs for access a user has granted for a section
+  * 'api\_access-<user\_id>-<section\_id>-<api\_id>' - The api access permissions a user has granted for a section to a specific API
+  * 'activity-<activity\_id>-<version>' - An activity
+  * 'due\_badges-<section\_id>-<term\_id>' - Due badges for a given section and term
+  * 'groupings-<section\_id>' - The groupings for a section
+  * 'programme-<section\_id>-<term\_id>' - The programme for a section/term
+  * 'badge\_requirements-<section\_id>-<evening\_id>' - The badge requirements met on an evening
+  * 'notepad-<section\_id>' - The notepad for a give section
+  * 'events-<section\_id>' - An Array of IDs of Events which belong to a section
+  * 'event-<event\_id>' - An individual event
+  * 'event\_attendance-<event\_id>' - Attendance for an event
+  * 'register\_structure-<section\_id>-<term\_id>' - The structure for a term's register
+  * 'register\_attendance-<section\_id>-<term\_id>' - The data for a term's record
+  * 'flexi\_record\_columns-<flexi\_record\_id>' - The structure for a flexi record
+  * 'flexi\_record\_data-<flexi\_record\_id>-<term\_id>' - The data for a flexi record
+  * 'badge\_stock-<section\_id>-<term\_id>' - The badge stock for a section
