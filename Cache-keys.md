@@ -38,4 +38,4 @@ Examples:
   * 'flexi\_record\_data-<flexi\_record\_id>-<term\_id>' - The data for a flexi record
   * 'badge\_stock-<section\_id>' - The badge stock for a section
   * 'badges-<section\_type>-<badge\_type>' - The list of badge details for a given section type and badge type
-  * 'badge_data-<section\_id>-<term\_id>-<badge\_key>' - The list of met badge requirements for a section, term and badge
+  * 'badge\_data-<section\_id>-<term\_id>-<badge\_key>' - The list of met badge requirements for a section, term and badge
