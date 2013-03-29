@@ -4,6 +4,7 @@ Welcome to the osm wiki!
 
 * [Cache structure](/robertgauld/osm/wiki/Cache-keys)
 * [Roadmap](/robertgauld/osm/wiki/Roadmap)
+* [Upgrading 0.4.x to 0.5.x](/robertgauld/osm/wiki/Upgrading-0.4.x-to-0.5.x)
 * [Upgrading 0.3.x to 0.4.x](/robertgauld/osm/wiki/Upgrading-0.3.x-to-0.4.x)
 * [Upgrading 0.2.x to 0.3.x](/robertgauld/osm/wiki/Upgrading-0.2.x-to-0.3.x)
 * [Upgrading 0.1.x to 0.2.x](/robertgauld/osm/wiki/Upgrading-0.1.x-to-0.2.x)
