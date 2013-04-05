@@ -39,3 +39,4 @@ Examples:
   * 'badge\_stock-[section\_id]' - The badge stock for a section
   * 'badges-[section\_type]-[badge\_type]' - The list of badge details for a given section type and badge type
   * 'badge\_data-[section\_id]-[term\_id]-[badge\_key]' - The list of met badge requirements for a section, term and badge
+  * 'badge\_summary-[section\_id]-[term\_id]-[badge\_type]' - The sumarry of earnt badges for a section, term and badge type
