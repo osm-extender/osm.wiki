@@ -3,16 +3,11 @@
 The milestones below show what each version will support, some features have been / may be implemented earlier if their is demand - jus task for it.
 The feature titles are taken from [OSM's Features Page](https://www.onlinescoutmanager.co.uk/features.php).
 
-## Version 1.0.0
-
-  * All bronze features in OSM implemented
-
 ## Version 1.1.0
 
   * All silver features in OSM implemented
     * Events (believed complete in version 0.1.13)
-    * Attendance Register
-    * Record Subs Payments
+    * Attendance Register (believed complete in version 0.6.0)
 
 ## Version 1.2.0
 
@@ -26,6 +21,9 @@ The feature titles are taken from [OSM's Features Page](https://www.onlinescoutm
     * Get My.SCOUT link for a member (included in version 0.2.0)
     * Files in events
 
+
 # Achieved
 
-No milestones have been achieved.
+The following milestones have been met.
+
+  * Version 1.0.0 - All bronze features in OSM implemented (7th April 2013)
