@@ -20,6 +20,7 @@ The feature titles are taken from [OSM's Features Page](https://www.onlinescoutm
   * All My.SCOUT features implemented)
     * Get My.SCOUT link for a member (included in version 0.2.0)
     * Files in events
+    * Online payments
 
 
 # Achieved
