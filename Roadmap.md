@@ -1,6 +1,6 @@
 # The Future
 
-The milestones below show what each version will support, some features have been / may be implemented earlier if their is demand - jus task for it.
+The milestones below show what each version will support, some features have been / may be implemented earlier if their is demand - just ask for it.
 The feature titles are adapted from [OSM's Features Page](https://www.onlinescoutmanager.co.uk/features.php).
 
 ## Version 1.2.0
@@ -24,6 +24,18 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
       * Get payment statuses for a schedule
       * Update payment status for a member/schedule
       * Get payment status history for a member/schedule
+
+## Version 1.4.0
+
+  * Adult specific stuff added
+    * Records
+      * Adventurous Permits A-M
+      * Adventurous Permits N-Z
+      * Dates
+      * Leader Training
+      * Manager Training
+      * Permits
+      * Supplementary Training
 
 
 # Achieved
