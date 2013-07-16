@@ -37,6 +37,12 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
       * Permits
       * Supplementary Training
 
+## Version 2.0.0
+
+  * Use ruby 2 stuff (stops support for rubies < 2.0.0)
+  * Get badge stock from new API (including desired stock??)
+  * Improve API consistency
+
 
 # Achieved
 
