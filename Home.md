@@ -5,7 +5,7 @@ Welcome to the osm wiki!
 * [Cache structure](/robertgauld/osm/wiki/Cache-keys)
 * [Roadmap](/robertgauld/osm/wiki/Roadmap)
 
-## Upgrading between major versions
+## Upgrading between major versions:
 
 * Upgrading 0.6.x to 1.0.x - Nothing to do, this was a version bump to denote progress on the [roadmap](/robertgauld/osm/wiki/Roadmap).
 * [Upgrading 0.5.x to 0.6.x](/robertgauld/osm/wiki/Upgrading-0.4.x-to-0.5.x)

@@ -32,6 +32,7 @@ Examples:
   * 'events-[section\_id]' - An Array of IDs of Events which belong to a section
   * 'event-[event\_id]' - An individual event
   * 'event\_attendance-[event\_id]' - Attendance for an event
+  * 'event\_attendance\_audit-[event\_id]-[member\_id]' - Audit trail for a member's attendance at an event
   * 'register\_structure-[section\_id]-[term\_id]' - The structure for a term's register
   * 'register\_attendance-[section\_id]-[term\_id]' - The data for a term's record
   * 'flexi\_record\_columns-[flexi\_record\_id]' - The structure for a flexi record
@@ -41,3 +42,9 @@ Examples:
   * 'badge\_data-[section\_id]-[term\_id]-[badge\_key]' - The list of met badge requirements for a section, term and badge
   * 'badge\_summary-[section\_id]-[term\_id]-[badge\_type]' - The sumarry of earnt badges for a section, term and badge type
   * 'sms\_delivery\_reports-[section\_id]' - The SMS delivery reports for a section
+  * 'gift\_aid\_donations-[section\_id]-[term\_id]' - The donations made
+  * 'gift\_aid\_data-[section\_id]-[term\_id]' - The data for donations
+  * 'budgets-[section\_id]' - The budgets for a section
+  * 'invoice-[invoice\_id]' - An invoice
+  * 'invoice\_ids-[section\_id]' - The invoice IDs for a section
+  * 'invoice\_items-[invoice\_id]' - Items for an invoice
