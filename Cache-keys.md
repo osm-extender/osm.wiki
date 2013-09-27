@@ -21,6 +21,7 @@ Examples:
   * 'terms-[osm\_user\_id]' - An Array of the IDs for Terms the user can access
   * 'term-[term\_id]' - An individual term
   * 'members-[section\_id]-[term\_id]' - Members of a section in a term
+  * 'member\_photo-[section\_id]-[black\_and\_white]' - Photo of a member
   * 'api\_access-[user\_id]-[section\_id]' - An Array of API IDs for access a user has granted for a section
   * 'api\_access-[user\_id]-[section\_id]-[api\_id]' - The api access permissions a user has granted for a section to a specific API
   * 'activity-[activity\_id]-[version]' - An activity
