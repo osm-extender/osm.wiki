@@ -33,6 +33,7 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
 ## Version 2.0.0
 
   * Use ruby 2 stuff (stops support for rubies < 2.0.0)
+  * Stop support for active_model < 4 (stops abillity to use in a Rails 3 app)
   * Get badge stock from new API (including desired stock??)
   * Improve API consistency
 
