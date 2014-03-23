@@ -5,7 +5,7 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
 
 ## Version 1.3.0
 
-  * All My.SCOUT features implemented)
+  * All My.SCOUT features implemented
     * Get My.SCOUT link for a member (included in version 0.2.0)
     * Files in events
     * Online payments
@@ -16,7 +16,6 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
       * Get payment statuses for a schedule
       * Update payment status for a member/schedule
       * Get payment status history for a member/schedule
-    * Get parent's last logged in time
 
 ## Version 1.4.0
 
@@ -29,6 +28,10 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
       * Manager Training
       * Permits
       * Supplementary Training
+
+## Version 1.5.0
+
+  * Quartermasters database
 
 ## Version 2.0.0
 
