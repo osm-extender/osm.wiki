@@ -30,6 +30,7 @@ Examples:
   * 'programme-[section\_id]-[term\_id]' - The programme for a section/term
   * 'badge\_requirements-[section\_id]-[evening\_id]' - The badge requirements met on an evening
   * 'notepad-[section\_id]' - The notepad for a give section
+  * 'events-[section\_id]' - An Array of Hashes of basic event details for a section
   * 'events-[section\_id]' - An Array of IDs of Events which belong to a section
   * 'event-[event\_id]' - An individual event
   * 'event\_attendance-[event\_id]' - Attendance for an event
