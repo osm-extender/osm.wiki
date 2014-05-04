@@ -28,6 +28,7 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
       * Manager Training
       * Permits
       * Supplementary Training
+  * Quartermaster DB
 
 ## Version 1.5.0
 
