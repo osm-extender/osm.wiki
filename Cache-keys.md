@@ -33,7 +33,7 @@ Examples:
   * 'events-[section\_id]' - An Array of Hashes of basic event details for a section
   * 'events-[section\_id]' - An Array of IDs of Events which belong to a section
   * 'event-[event\_id]' - An individual event
-  * 'event\_attendance-[event\_id]' - Attendance for an event
+  * 'event\_attendance-[event\_id]-[term\_id]' - Attendance for an event
   * 'event\_attendance\_audit-[event\_id]-[member\_id]' - Audit trail for a member's attendance at an event
   * 'register\_structure-[section\_id]-[term\_id]' - The structure for a term's register
   * 'register\_attendance-[section\_id]-[term\_id]' - The data for a term's record
