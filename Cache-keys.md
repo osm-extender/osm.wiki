@@ -41,8 +41,9 @@ Examples:
   * 'flexi\_record\_data-[flexi\_record\_id]-[term\_id]' - The data for a flexi record
   * 'badge\_stock-[section\_id]' - The badge stock for a section
   * 'badges-[section\_type]-[badge\_type]' - The list of badge details for a given section type and badge type
-  * 'badge\_data-[section\_id]-[term\_id]-[badge\_key]' - The list of met badge requirements for a section, term and badge
+  * 'badge\_data-[section\_id]-[term\_id]-[badge\_id]-[badge\_version]' - The list of met badge requirements for a section, term and badge
   * 'badge\_summary-[section\_id]-[term\_id]-[badge\_type]' - The sumarry of earnt badges for a section, term and badge type
+  * 'badge\_module\_completion\_data' - The extra completion data for badge modules (since we need to use 2 queries to get everything)
   * 'sms\_delivery\_reports-[section\_id]' - The SMS delivery reports for a section
   * 'gift\_aid\_donations-[section\_id]-[term\_id]' - The donations made
   * 'gift\_aid\_data-[section\_id]-[term\_id]' - The data for donations
