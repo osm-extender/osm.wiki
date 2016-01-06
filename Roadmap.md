@@ -17,7 +17,14 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
       * Update payment status for a member/schedule
       * Get payment status history for a member/schedule
 
-## Version 1.4.0
+## Version 2.0.0
+
+  * Use ruby 2 stuff (stops support for rubies < 2.0.0)
+  * Stop support for active_model < 4 (stops abillity to use in a Rails 3 app)
+  * Get badge stock from new API (including desired stock??)
+  * Improve API consistency
+
+## Version 2.1.0
 
   * Adult specific stuff added
     * Records
@@ -28,18 +35,10 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
       * Manager Training
       * Permits
       * Supplementary Training
-  * Quartermaster DB
 
-## Version 1.5.0
+## Version 2.2.0
 
   * Quartermasters database
-
-## Version 2.0.0
-
-  * Use ruby 2 stuff (stops support for rubies < 2.0.0)
-  * Stop support for active_model < 4 (stops abillity to use in a Rails 3 app)
-  * Get badge stock from new API (including desired stock??)
-  * Improve API consistency
 
 
 # Achieved
