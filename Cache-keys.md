@@ -7,9 +7,10 @@ should be used. This gem uses a defined hierachy to achieve this.
 
 # The Hierachy
 
-A key will generally look like this: [prepend]-[osm|ogm]-[key]
+A key will generally look like this: [prepend]-[version]-[osm|ogm]-[key]
 
   * Where [prepend] is the user changeable text prepended to each key ('OSMAPI' by default)
+  * And [version] is the gem version (for versios >= 1.2.18)
   * And [osm|ogm] is the site used (Online Scout Manager or Online Guide Manager)
   * And [key] is the key created for the object. This also follows a pattern: [class.name.downcase]-[key]
 
@@ -51,3 +52,4 @@ Examples:
   * 'invoice-[invoice\_id]' - An invoice
   * 'invoice\_ids-[section\_id]' - The invoice IDs for a section
   * 'invoice\_items-[invoice\_id]' - Items for an invoice
+  * 'sms\_credits-[section\_id]' - The remaining SMS credits for a section

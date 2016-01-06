@@ -3,6 +3,7 @@ Welcome to the osm wiki!
 # Useful starting places:
 
 * [Cache structure](/robertgauld/osm/wiki/Cache-keys)
+* [API Targets](/robertgauld/osm/wiki/API-Targets)
 * [Roadmap](/robertgauld/osm/wiki/Roadmap)
 
 ## Upgrading between major versions:
