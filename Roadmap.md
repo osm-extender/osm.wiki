@@ -16,6 +16,9 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
       * Get payment statuses for a schedule
       * Update payment status for a member/schedule
       * Get payment status history for a member/schedule
+    * Get email templates
+    * Set email templates (possibly)
+    * Send emails
 
 ## Version 2.0.0
 
@@ -23,6 +26,7 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
   * Stop support for active_model < 4 (stops abillity to use in a Rails 3 app)
   * Get badge stock from new API (including desired stock??)
   * Improve API consistency
+  * Fetch email delivery reports
 
 ## Version 2.1.0
 
