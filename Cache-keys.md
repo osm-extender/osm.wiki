@@ -53,3 +53,4 @@ Examples:
   * 'invoice\_ids-[section\_id]' - The invoice IDs for a section
   * 'invoice\_items-[invoice\_id]' - Items for an invoice
   * 'sms\_credits-[section\_id]' - The remaining SMS credits for a section
+  * 'user\_roles-[osm\_user\_id]' - The roles for the user
