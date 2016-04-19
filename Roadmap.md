@@ -19,6 +19,7 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
     * Get email templates
     * Set email templates (possibly)
     * Send emails
+    * Get email delivery reports
 
 ## Version 2.0.0
 
