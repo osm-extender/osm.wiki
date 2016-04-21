@@ -31,7 +31,7 @@ Examples:
   * 'programme-[section\_id]-[term\_id]' - The programme for a section/term
   * 'badge\_requirements-[section\_id]-[evening\_id]' - The badge requirements met on an evening
   * 'notepad-[section\_id]' - The notepad for a give section
-  * 'events-[section\_id]' - An Array of Hashes of basic event details for a section
+  * 'events\_list-[section\_id]' - An Array of Hashes of basic event details for a section
   * 'events-[section\_id]' - An Array of IDs of Events which belong to a section
   * 'event-[event\_id]' - An individual event
   * 'event\_attendance-[event\_id]-[term\_id]' - Attendance for an event
@@ -54,3 +54,6 @@ Examples:
   * 'invoice\_items-[invoice\_id]' - Items for an invoice
   * 'sms\_credits-[section\_id]' - The remaining SMS credits for a section
   * 'user\_roles-[osm\_user\_id]' - The roles for the user
+  * 'email\_delivery\_reports-[section\_id]' - The email delivery reports for a section
+  * 'email\_delivery\_reports\_email-[section\_id]-[delivery\_report\_id] - The general email which was sent
+  * 'email\_delivery\_reports\_email-[section\_id]-[delivery\_report\_id]-[recipient\_id] - The email which was sent
