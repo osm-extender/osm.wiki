@@ -59,3 +59,6 @@ Examples:
   * 'email\_delivery\_reports\_email-[section\_id]-[delivery\_report\_id]-[recipient\_id] - The email which was sent
   * 'myscout-parent\_login\_history-[section\_id]' - Login history for My.SCOUT
   * 'myscout-template-[section\_id]-[template\_id]' - My.SCOUT template
+  * 'online\_payments-schedule\_list-[section\_id]' - A simple list of schedule ID and name for a section
+  * 'online\_payments-schedule-[schedule\_id]' - A payment schedule
+  * 'online\_payments-for\_members-[schedule\_id]-[term\_id]' - Payment records for a payment schedule
