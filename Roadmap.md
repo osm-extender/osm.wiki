@@ -32,7 +32,7 @@ The feature titles are adapted from [OSM's Features Page](https://www.onlinescou
 
 The following milestones have been met.
 
-  * Version 1.0.0 - All bronze features in OSM implemented (7th April 2013)
-  * Version 1.1.0 - All silver features in OSM implemented (this was completed before 1.0.0 due to the demands of OSM Extender, version number skipped)
-  * Version 1.2.0 - All gold features in OSM implemeted (2nd September 2013)
   * Version 1.3.0 - All My.SCOUT features in OSM implemented (2nd May 2016)
+  * Version 1.2.0 - All gold features in OSM implemeted (2nd September 2013)
+  * Version 1.1.0 - All silver features in OSM implemented (this was completed before 1.0.0 due to the demands of OSM Extender, version number skipped)
+  * Version 1.0.0 - All bronze features in OSM implemented (7th April 2013)
